@@ -12,6 +12,9 @@ OpenWrt nên Ram, và ổ cứng trống nhiều - xem ảnh dưới nhé
 
 <img width="3782" height="2045" alt="image" src="https://github.com/user-attachments/assets/f4250747-4fd2-4055-8252-a5c1685edddc" />
 
+<img width="2117" height="1254" alt="image" src="https://github.com/user-attachments/assets/94b68f63-6a9d-49e2-af62-a36a2f3e532f" />
+
+
 ### 1. Tiện ích mở rộng
 
 | Tiện ích | Gói chính | Tác dụng và ảnh hưởng CPU |
